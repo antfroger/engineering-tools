@@ -1,4 +1,6 @@
-# Software Engineering Tools
+# Awesome Software Engineering Tools
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated list of very useful tools, platforms and resources to build high quality web applications.
 
