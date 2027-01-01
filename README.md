@@ -144,6 +144,7 @@ A curated list of very useful tools, platforms and resources to build high quali
 * [Grype](https://github.com/anchore/grype) - A vulnerability scanner for container images and filesystems.
 * [OWASP ZAP](https://www.zaproxy.org/) - Dynamic application security testing for web applications.
 * [Pixee](https://pixee.ai) - Pixeebot finds security and code quality issues in your code and creates merge-ready pull requests with recommended fixes.
+* [Molosk](https://molosk.com) - Proprietary/freemium dependency security platform with a free account: dependency reputation score (0-100), 3D dependency map, local scanner (84 rules, code stays local), GitHub PR check, and MCP integration. Actively maintained..
 
 ## Testing
 
